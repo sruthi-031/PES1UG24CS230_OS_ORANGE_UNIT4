@@ -59,3 +59,7 @@ static inline const char* pes_author(void) {
 }
 
 #endif // PES_H
+// ADD THIS (VERY IMPORTANT)
+
+int object_write(ObjectType type, const void *data, size_t len, ObjectID *id_out);
+int object_read(const ObjectID *id, ObjectType *type, void **data, size_t *len);
